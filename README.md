@@ -1,9 +1,9 @@
-# library-template
+# ts-library-template
 
-[![Open on npmx.dev](https://npmx.dev/api/registry/badge/version/@heyq02/library-template)](https://npmx.dev/package/@heyq02/library-template)
-[![Open on npmx.dev](https://npmx.dev/api/registry/badge/downloads/@heyq02/library-template)](https://npmx.dev/package/@heyq02/library-template)
-[![Open on npmx.dev](https://npmx.dev/api/registry/badge/license/@heyq02/library-template)](https://npmx.dev/package/@heyq02/library-template)
-[![Open on npmx.dev](https://npmx.dev/api/registry/badge/updated/@heyq02/library-template)](https://npmx.dev/package/@heyq02/library-template)
+[![Open on npmx.dev](https://npmx.dev/api/registry/badge/version/@heyq02/ts-library-template)](https://npmx.dev/package/@heyq02/ts-library-template)
+[![Open on npmx.dev](https://npmx.dev/api/registry/badge/downloads/@heyq02/ts-library-template)](https://npmx.dev/package/@heyq02/ts-library-template)
+[![Open on npmx.dev](https://npmx.dev/api/registry/badge/license/@heyq02/ts-library-template)](https://npmx.dev/package/@heyq02/ts-library-template)
+[![Open on npmx.dev](https://npmx.dev/api/registry/badge/updated/@heyq02/ts-library-template)](https://npmx.dev/package/@heyq02/ts-library-template)
 
 This is a minimum template for developing Npm package.
 
@@ -13,22 +13,22 @@ This is a minimum template for developing Npm package.
 
 ```sh
 # ✨ Auto-detect
-npx nypm install @heyq02/library-template
+npx nypm install @heyq02/ts-library-template
 
 # npm
-npm install @heyq02/library-template
+npm install @heyq02/ts-library-template
 
 # yarn
-yarn add @heyq02/library-template
+yarn add @heyq02/ts-library-template
 
 # pnpm
-pnpm add @heyq02/library-template
+pnpm add @heyq02/ts-library-template
 
 # bun
-bun install @heyq02/library-template
+bun install @heyq02/ts-library-template
 
 # deno
-deno install npm:@heyq02/library-template
+deno install npm:@heyq02/ts-library-template
 ```
 
 <!-- /automd -->
@@ -38,11 +38,9 @@ deno install npm:@heyq02/library-template
 <!-- automd:file src="./src/example.ts" code -->
 
 ```ts [example.ts]
-import { consola } from 'consola'
-
 import { fn } from '@/index.js'
 
-consola.log(fn())
+fn()
 ```
 
 <!-- /automd -->
@@ -68,11 +66,11 @@ consola.log(fn())
 
 <!-- automd:contributors author="heyq02" license="MIT" -->
 
-Published under the [MIT](https://github.com/heyq02/library-template/blob/main/LICENSE) license.
-Made by [@heyq02](https://github.com/heyq02) and [community](https://github.com/heyq02/library-template/graphs/contributors) 💛
+Published under the [MIT](https://github.com/template-gallery/ts-library-template/blob/main/LICENSE) license.
+Made by [@heyq02](https://github.com/heyq02) and [community](https://github.com/template-gallery/ts-library-template/graphs/contributors) 💛
 <br><br>
-<a href="https://github.com/heyq02/library-template/graphs/contributors">
-<img src="https://contrib.rocks/image?repo=heyq02/library-template" />
+<a href="https://github.com/template-gallery/ts-library-template/graphs/contributors">
+<img src="https://contrib.rocks/image?repo=template-gallery/ts-library-template" />
 </a>
 
 <!-- /automd -->
